@@ -1,8 +1,8 @@
 source "https://rubygems.org"
-#gemspec
+gemspec
 gem "minimal-mistakes-jekyll"
 
-gem "csv"
-gem "base64"
-gem "bigdecimal"
-gem "logger"
+# gem "csv"
+# gem "base64"
+# gem "bigdecimal"
+# gem "logger"
