@@ -1,0 +1,16 @@
+# main links
+main:
+  - title: "Home"
+    url: /
+  - title: "The project"
+    url: /project/
+  - title: "Hardware"
+    url: /hardware/
+  - title: "Software"
+    url: /software/
+  - title: "Results"
+    url: /results/
+  # - title: "Posts"
+  #   url: /posts/
+  - title: "About"
+    url: /about/
