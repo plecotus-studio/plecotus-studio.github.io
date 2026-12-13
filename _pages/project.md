@@ -4,9 +4,9 @@ permalink: /project/
 title: false
 ---
 
-## Project
+![Plecotus auritus](/assets/images/Pleco2_Jarmo.png "Plecotus auritus")
 
-**Note:** Work in progress...
+## Project
 
 This is not a real project, as we have no external client and no external funding.
 However, it is useful to use the project format to describe why we are doing
@@ -23,7 +23,7 @@ Jarmo and I met at Valsörarna in September 2026. We were both working as volunt
 Valsörarna is a small archipelago located between Umeå in Sweden and Vasa in Finland,
 at 63.4 degrees north latitude.
 Jarmo worked primarily with the bats, while I experimented with my own custom-built
-monitoring systems for ultrasound and infrared video.
+monitoring systems for ultrasound and infrared/thermal video.
 
 Jarmo invited me to visit his study sites in southern Finland during the summer season of 2027.
 I couldn’t wait, so I visited him in early November 2026 instead.
@@ -33,7 +33,7 @@ a small kit to begin testing the concept during the 2026/2027 winter season.
 Since the test system has worked better than expected we have great plans for the next 2027 summer season.
 
 We are also trying to invite other people to formulate questions than maybe can be answered
-when collecting PAVM (passive acoustic and visual monitoring) data, as well as helping us to dig
+when collecting **PAVM** (passive acoustic and visual monitoring) data, as well as helping us to dig
 deeper into the sound and video files that we are collecting.
 
 ### Main goal
@@ -67,20 +67,18 @@ The system for video works well at the moment, but it is still under development
 
 The post processing system works for this kind of video files, but it is also under development.
 
-To share multimodal data the **Camtrap Data Package format version 2** is probably the best alternative.
-Version 1 can be used for videos, but version 2, that also includes audio, is under development.
-The good thing here is that we can provide them with test data during their development and ensure
-that the final data package format suits our need when i comes to monitoring data for bats.
-
 A systematic way to handle metadata as early as possible in the processing pipeline,
-and make it compatible with the Camtrap DP format must be developed.
+and make it compatible with the [**Camtrap DP**](https://camtrap-dp.tdwg.org)
+format must be developed.
 
 ### Planning - results
 
-The best way to share data is probably by storing the data at [Zenodo](https://zenodo.org), or something similar,
-and then publish metadata to [GBIF](https://www.gbif.org) by using the Camtrap DP format.
+The best way to share data is probably by storing the data at [**Zenodo**](https://zenodo.org),
+or something similar,
+and then publish metadata to [**GBIF**](https://www.gbif.org) by using the
+[**Camtrap DP**](https://camtrap-dp.tdwg.org)  format.
 
 Then we also need a way to share data when working with it before it can be published,
 as described above.
-Not all data will reach the quality level that makes it a candidate to be published and we
-need a solution for collaboration on that kind of data too.
+Not all data will reach the quality level that makes it a candidate to be published,
+and we need a solution for collaboration on that kind of data too.

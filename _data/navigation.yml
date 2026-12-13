@@ -10,7 +10,7 @@ main:
     url: /software/
   - title: "Results"
     url: /results/
-  # - title: "Posts"
-  #   url: /posts/
-  - title: "About"
-    url: /about/
+  - title: "Posts"
+    url: /posts/
+  # - title: "About"
+  #   url: /about/

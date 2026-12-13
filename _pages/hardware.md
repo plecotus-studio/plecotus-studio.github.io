@@ -8,7 +8,7 @@ title: false
 
 **Note:** Work in progress...
 
-## The 2026/2027 winter season
+### The 2026/2027 winter season
 
 During this first winter we are using one Raspberry Pi minicomputer with two infrared cameras.
 
@@ -28,5 +28,6 @@ The second camera is triggered from this system when sound is detected.
 Both the sound system and the second camera have pre-capture buffers that means that
 they capture whats happening before the triggering event occurs.
 
-## The 2027 summer season
+### The 2027 summer season
 
+[TODO: Add more...]
